@@ -1,3 +1,25 @@
+const loader = document.querySelector("#loader");
+if (loader) {
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const finishLoading = () => {
+    loader.classList.add("is-done");
+    document.body.classList.remove("is-loading");
+    window.setTimeout(() => loader.remove(), reduceMotion ? 0 : 800);
+  };
+
+  if (reduceMotion) {
+    finishLoading();
+  } else {
+    const started = performance.now();
+    const revealPage = () => {
+      const remaining = Math.max(0, 1650 - (performance.now() - started));
+      window.setTimeout(finishLoading, remaining);
+    };
+    if (document.readyState === "complete") revealPage();
+    else window.addEventListener("load", revealPage, { once: true });
+  }
+}
+
 const menuToggle = document.querySelector(".menu-toggle");
 const siteNav = document.querySelector(".site-nav");
 
@@ -96,7 +118,6 @@ const revealItems = document.querySelectorAll([
   ".hero-copy > .hero-intro",
   ".hero-copy > .hero-actions",
   ".hero-copy > .hero-note",
-  ".hero-photo",
   ".section-heading",
   ".about-copy > p",
   ".about-copy > a",

@@ -5,18 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f8fbff">
     <meta name="description" content="Portofolio Annisa Nur Utami, biasa dipanggil Runa, siswi Rekayasa Perangkat Lunak.">
-    <title>Runa — Annisa Nur Utami</title>
+    <title>Runnie's — Annisa Nur Utami</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Caveat:wght@500;600;700&family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&family=Sniglet:wght@400;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
   </head>
-  <body>
+  <body class="is-loading">
+    <div class="loader" id="loader" role="status" aria-live="polite" aria-label="Memuat Runnie's">
+      <div class="loader-lockup">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span class="brand-word">Runnie<span class="brand-dot">'s</span></span>
+      </div>
+      <div class="loader-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+    </div>
+    <noscript><style>.loader{display:none}body.is-loading{overflow:auto}</style></noscript>
     <header class="site-header">
-      <a class="brand" href="#home" aria-label="Runa, kembali ke beranda">
-        <span class="brand-mark">R</span>
-        <span>Runa<span class="brand-dot">.</span></span>
+      <a class="brand" href="#home" aria-label="Runnie's, kembali ke beranda">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span class="brand-word">Runnie<span class="brand-dot">'s</span></span>
       </a>
       <button class="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="site-nav">
         <span></span><span></span>
@@ -35,24 +43,18 @@
       <section class="hero section-wrap" id="home">
         <div class="hero-copy">
           <p class="eyebrow"><span class="status-dot"></span> HALO, KENALAN YUK!!</p>
-          <h1>Halo, aku<br><span>Runa!</span><span class="hero-sparkle" aria-hidden="true">✳</span></h1>
+          <h1>Halo, aku<br><span>Runa!</span></h1>
           <p class="hero-intro">Halo! Aku <strong>Annisa Nur Utami</strong>, panggil saja Runa. Anak Rekayasa Perangkat Lunak SMK BINA MANDIRI MULTIMEDIA yang hobi mengulik desain unik dan selalu tertantang menghadirkan konsep segar di setiap proyek web.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#portofolio">Lihat karyaku <span aria-hidden="true">↓</span></a>
             <a class="text-link" href="#about">Kenalan dulu <span aria-hidden="true">↗</span></a>
           </div>
-          <div class="hero-note"><span class="note-star" aria-hidden="true">✦</span> currently learning & making cute things</div>
+          <div class="hero-note"><span class="note-star" aria-hidden="true">✦</span> currently learning and making cute things</div>
         </div>
 
         <div class="hero-art" aria-label="Foto Runa">
-          <span class="orbit orbit-one" aria-hidden="true"></span>
-          <span class="orbit orbit-two" aria-hidden="true"></span>
-          <span class="star star-two" aria-hidden="true">✳</span>
-          <span class="hero-label">hello, it's me!</span>
           <img class="hero-photo" src="assets/runa-profile.png" alt="Foto Runa, Annisa Nur Utami">
-          <span class="tiny-heart" aria-hidden="true">♡</span>
         </div>
-        <a class="scroll-cue" href="#about" aria-label="Gulir ke tentang saya"><span></span> SCROLL A LITTLE</a>
       </section>
 
       <section class="about section-wrap" id="about">
@@ -63,7 +65,6 @@
             <a class="text-link" href="#portofolio">Lihat portofolioku <span aria-hidden="true">↗</span></a>
           </div>
           <div class="about-card">
-            <div class="card-sticker" aria-hidden="true">♡</div>
             <p class="handwritten">a few things about me</p>
             <ul class="fact-list">
               <li><span class="fact-icon">✿</span><span><small>NAMA PANGGILAN</small><strong>Runa</strong></span></li>
@@ -74,7 +75,7 @@
               <span class="certificate-teaser-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M6 3.5h8l4 4V14"></path><path d="M14 3.5v4h4M6 3.5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h7"></path><circle cx="17.5" cy="17.5" r="3.5"></circle><path d="m15.5 20-1 2.5 3-1 3 1-1-2.5"></path></svg>
               </span>
-              <span class="certificate-teaser-copy"><strong>Sertifikat &amp; dokumen</strong><small>Lihat sertifikat PDF</small></span>
+              <span class="certificate-teaser-copy"><strong>Sertifikat dan dokumen</strong><small>Lihat sertifikat PDF</small></span>
               <span class="certificate-teaser-status" aria-hidden="true">PDF ↗</span>
             </a>
           </div>
@@ -84,13 +85,13 @@
       <section class="skills section-wrap" id="keahlian">
         <div class="section-heading">
           <p class="eyebrow">TOOLS OF MY TRADE</p>
-          <h2>Keahlian &amp; Teknologi <span aria-hidden="true">✧</span></h2>
+          <h2>Keahlian dan Teknologi</h2>
         </div>
         <div class="skills-grid">
           <article class="skill-card skill-card-apps">
             <div class="skill-card-heading">
               <span class="skill-card-icon" aria-hidden="true">&lt;/&gt;</span>
-              <h3>Bahasa &amp; Framework</h3>
+              <h3>Bahasa dan Framework</h3>
             </div>
             <ul class="skill-tags skill-app-list">
               <li><span class="skill-app-icon"><img src="assets/skill-icons/php.svg" alt="" loading="lazy"></span><span>PHP (Native)</span></li>
@@ -103,7 +104,7 @@
           <article class="skill-card skill-card-apps">
             <div class="skill-card-heading">
               <span class="skill-card-icon" aria-hidden="true">⌘</span>
-              <h3>Tools &amp; Environment</h3>
+              <h3>Tools dan Environment</h3>
             </div>
             <ul class="skill-tags skill-app-list">
               <li><span class="skill-app-icon"><img src="assets/skill-icons/figma.svg" alt="" loading="lazy"></span><span>Figma</span></li>
@@ -147,7 +148,7 @@
         <div class="projects-heading">
           <div class="section-heading">
             <p class="eyebrow">SELECTED WORK · 06</p>
-            <h2>Proyek &amp; Portofolio <span aria-hidden="true">✧</span></h2>
+            <h2>Proyek dan Portofolio</h2>
           </div>
           <p class="section-subtitle">Kumpulan proyek website dan desain yang pernah aku kerjakan.</p>
         </div>
@@ -221,7 +222,7 @@
               <h3>Yune.co</h3>
               <p class="project-description">Website toko online untuk merchandise anime, mainan, dan barang koleksi, dengan katalog produk serta fitur pencarian dan keranjang.</p>
               <ul class="project-tech"><li>E-Commerce</li><li>Katalog Produk</li><li>Online Store</li></ul>
-              <span class="project-open">LIHAT DETAIL &amp; SLIDE <span aria-hidden="true">↗</span></span>
+              <span class="project-open">LIHAT DETAIL DAN SLIDE <span aria-hidden="true">↗</span></span>
             </div>
           </a>
         </div>
@@ -241,14 +242,14 @@
       <section class="education section-wrap" id="pendidikan">
         <div class="section-heading">
           <p class="eyebrow">MY LEARNING JOURNEY</p>
-          <h2>Pendidikan <span aria-hidden="true">✿</span></h2>
+          <h2>Pendidikan</h2>
         </div>
         <article class="timeline-card">
           <a class="school-logo-link" href="https://smkbinamandirimultimedia.sch.id/" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi situs SMK Bina Mandiri Multimedia">
             <img class="school-logo" src="assets/smk-bina-mandiri-logo-updated.png" alt="Logo SMK Bina Mandiri Multimedia">
           </a>
           <div class="timeline-content">
-            <p class="timeline-label">SEKOLAH & PROGRAM KEAHLIAN</p>
+            <p class="timeline-label">SEKOLAH DAN PROGRAM KEAHLIAN</p>
             <h3>SMK BINA MANDIRI MULTIMEDIA</h3>
             <p>Rekayasa Perangkat Lunak (RPL) — belajar pengembangan perangkat lunak, desain web, dan mewujudkan ide kreatif.</p>
             <div class="profile-links">
@@ -318,17 +319,17 @@
             </div>
 
             <section class="internship-detail-section">
-              <p class="internship-detail-kicker">PENGALAMAN &amp; PERAN RUNA</p>
+              <p class="internship-detail-kicker">PENGALAMAN DAN PERAN RUNA</p>
               <div class="internship-detail-grid">
                 <div class="internship-detail-card">
-                  <h3>Peran &amp; pendampingan</h3>
+                  <h3>Peran dan pendampingan</h3>
                   <ul class="internship-detail-list">
                     <li><strong>Durasi</strong><span>Praktik Kerja Lapangan selama 6 bulan</span></li>
                     <li><strong>Pembimbing</strong><span>Bapak Muhammad Aditya Prayoga, Project Manager</span></li>
                   </ul>
                 </div>
                 <div class="internship-detail-card">
-                  <h3>Tugas &amp; pekerjaan</h3>
+                  <h3>Tugas dan pekerjaan</h3>
                   <ul class="internship-detail-list internship-bullet-list">
                     <li>Membuat desain UI/UX</li>
                     <li>Melakukan debugging</li>
@@ -340,7 +341,7 @@
             </section>
 
             <section class="internship-detail-section internship-learning">
-              <p class="internship-detail-kicker">ILMU &amp; MANFAAT YANG DIDAPAT</p>
+              <p class="internship-detail-kicker">ILMU DAN MANFAAT YANG DIDAPAT</p>
               <ul class="internship-learning-list">
                 <li>Memahami penggunaan Laravel</li>
                 <li>Belajar mengintegrasikan AI untuk pengembangan Laravel</li>
@@ -363,10 +364,8 @@
 
       <section class="contact section-wrap" id="contact">
         <div class="contact-card">
-          <span class="contact-spark contact-spark-one" aria-hidden="true">✳</span>
-          <span class="contact-spark contact-spark-two" aria-hidden="true">✦</span>
           <p class="eyebrow">LET'S KEEP IN TOUCH</p>
-          <h2>Profil Saya <span aria-hidden="true">♡</span></h2>
+          <h2>Profil Saya</h2>
           <p>Terima kasih sudah mampir ke portofolioku. Semoga kita bisa berbagi cerita dan ide kreatif!</p>
           <div class="contact-actions">
             <a class="button button-dark icon-link" href="https://wa.me/6281387387679" target="_blank" rel="noopener noreferrer" aria-label="Hubungi Runa lewat WhatsApp" title="WhatsApp">
@@ -388,8 +387,8 @@
     </main>
 
     <footer class="site-footer">
-      <a class="brand footer-brand" href="#home"><span class="brand-mark">R</span><span>made with <span class="footer-heart">♥</span> by Runa</span></a>
-      <span class="footer-note">✦ currently learning &amp; making cute things.</span>
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">R</span><span class="brand-word">Runnie<span class="brand-dot">'s</span></span></a>
+      <span class="footer-note">made with <span class="footer-heart">♥</span> by Runa</span>
       <p>© <span id="year"></span> Runa · little things, big ideas</p>
       <a class="back-top" href="#home">back to top ↑</a>
     </footer>
